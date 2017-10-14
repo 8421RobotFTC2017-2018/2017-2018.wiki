@@ -13,13 +13,13 @@ https://www.youtube.com/watch?v=VHyKE3B170k
 Once the FTC softwares were installed on the phones, This is a must-have step to set up the "configuration".
 The configuration must match your hardware.
 
+# Competition
+
 ### Robot in 3 Days (by Team 7182)
 
 https://www.youtube.com/watch?time_continue=6&v=w384EpOfDL4
 
 A four-minute video to show what a FTC game looks like.
-
-# Competition
 
 ### FTC Competition Kit
 
