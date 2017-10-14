@@ -4,8 +4,4 @@ This year we have team members:
 * A 
 * B
 
-Milestone
-
-Design
-
 
