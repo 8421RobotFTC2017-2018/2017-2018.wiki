@@ -21,6 +21,10 @@ https://www.youtube.com/watch?time_continue=6&v=w384EpOfDL4
 
 A four-minute video to show what a FTC game looks like.
 
+### FTC Relic Recovery: A Compilation of Ideas
+
+https://www.youtube.com/watch?v=zQ9bvTfkzf8
+
 ### FTC Competition Kit
 
 https://www.servocity.com/ftc-competition-kit
