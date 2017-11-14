@@ -29,6 +29,12 @@ https://www.youtube.com/watch?v=zQ9bvTfkzf8
 
 https://www.servocity.com/ftc-competition-kit
 
+### How We Built the Robot | Robot in 1 Weekend
+
+4:14 has a good demo how jewel detection should work
+
+https://www.youtube.com/watch?v=89S3aRfL7mY
+
 # Java
 
 ### Android Studio
