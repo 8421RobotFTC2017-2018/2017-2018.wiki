@@ -35,6 +35,9 @@ https://www.servocity.com/ftc-competition-kit
 
 https://www.youtube.com/watch?v=89S3aRfL7mY
 
+Navigating using Motor Encoders during Autonomous Period with Blocks Programming
+
+https://www.youtube.com/watch?v=OMBfgO-AntY&feature=youtu.be
 # Java
 
 ### Android Studio
