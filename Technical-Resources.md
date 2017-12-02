@@ -38,6 +38,12 @@ https://www.youtube.com/watch?v=89S3aRfL7mY
 Navigating using Motor Encoders during Autonomous Period with Blocks Programming
 
 https://www.youtube.com/watch?v=OMBfgO-AntY&feature=youtu.be
+
+# Rev
+
+Rev Expansion Hub - Getting Started Guide
+http://www.revrobotics.com/content/docs/REV-31-1153-GS.pdf
+
 # Java
 
 ### Android Studio
